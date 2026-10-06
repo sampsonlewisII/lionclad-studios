@@ -4,9 +4,15 @@ Source for the studio's public site, served by GitHub Pages.
 
 - `index.html`: studio home page
 - `privacy/index.html`: the Privacy Policy linked from the Google Play listing for **Graveyard Merge: Idle Monsters**
+- `privacy/pit-crew-manager/index.html`: the Privacy Policy for **Pit Crew Manager**
 - `assets/`: logo, icons and the shared stylesheet
 
 ## Changelog
+
+### v1.1.0 (2026-10-06)
+- Added the Pit Crew Manager Privacy Policy at `privacy/pit-crew-manager/` (no ads or analytics, data saved on the device only, optional Full Career Unlock through Google Play Billing).
+- Home page: added a Pit Crew Manager card linking to it.
+- Graveyard Merge Privacy Policy: no longer claims to cover "other games"; each game now has its own policy.
 
 ### v1.0.2 (2026-10-02)
 - Contact is now the studio email, lioncladstudios@gmail.com (Privacy Policy and home page footer), replacing the temporary GitHub Issues link.
