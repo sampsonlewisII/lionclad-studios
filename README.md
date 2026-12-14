@@ -9,6 +9,10 @@ Source for the studio's public site, served by GitHub Pages.
 
 ## Changelog
 
+### v1.2.0 (2026-12-14)
+- Home page: added a scrambling headline under the logo (`assets/scramble.js`), with the Zen Dots font self-hosted in `assets/fonts/` (SIL Open Font License). It stays still for visitors who prefer reduced motion.
+- Home page: both game cards now say the games are available on Google Play.
+
 ### v1.1.0 (2026-10-06)
 - Added the Pit Crew Manager Privacy Policy at `privacy/pit-crew-manager/` (no ads or analytics, data saved on the device only, optional Full Career Unlock through Google Play Billing).
 - Home page: added a Pit Crew Manager card linking to it.
